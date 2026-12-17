@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>davi artify | Pencil Art Teacher</title>
+<meta name="description" content="احتراف الرسم بالرصاص من الصفر مع davi artify - Pencil Art Teacher.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['Cairo','sans-serif'],display:['Playfair Display','serif']},
+colors:{charcoal:'#111111',obsidian:'#1C1C1E',slateink:'#52525B',gold:'#D49A3A',goldlight:'#FBF5EA',golddark:'#B57F26',softbg:'#F8F8FA'},
+boxShadow:{card:'0 10px 30px -5px rgba(0,0,0,.06)',cardhover:'0 20px 40px -10px rgba(0,0,0,.12)'}}}}
+</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{font-family:'Cairo',sans-serif;color:#111;background:#fff}
+.gold-gradient{background:linear-gradient(135deg,#D49A3A,#E5B45B)}
+.sk{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.hatch{background-image:repeating-linear-gradient(135deg,#0000000d 0 1px,transparent 1px 8px)}
+.details-content{display:none}.details-content.open{display:block;animation:fi .25s ease-out}
+@keyframes fi{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+#mobile-menu{display:none}#mobile-menu.open{display:flex}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #D49A3A;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.details-content.open{animation:none}}
+</style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-white">
+
+
+<!-- الشريط العلوي -->
+<div class="bg-charcoal text-white text-xs sm:text-sm border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <a href="tel:+249992039486" class="flex items-center gap-2 hover:text-gold transition" dir="ltr">
+        <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="font-semibold">0992039486</span>
+      </a>
+      <span class="hidden sm:inline text-white/30">|</span>
+      <span class="hidden sm:inline text-white/75">أونلاين وحضوري — السودان</span>
+    </div>
+    <a href="#contact" class="gold-gradient text-charcoal font-extrabold rounded-full px-4 py-1 text-xs sm:text-sm hover:opacity-90 transition">سجّل الآن ←</a>
+  </div>
+</div>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <div class="w-12 h-12 rounded-2xl bg-charcoal text-gold flex items-center justify-center font-display font-bold text-xl shadow-md overflow-hidden">
+        <img src="logo.png" alt="davi artify" class="w-full h-full object-contain" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span style="display:none">DA</span>
+      </div>
+      <div class="leading-tight text-right">
+        <span class="block text-xl font-black tracking-tight">davi artify</span>
+        <span class="block text-[11px] font-bold text-gold uppercase tracking-wider" dir="ltr">Pencil Art Teacher</span>
+      </div>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8 font-bold text-sm text-slateink" aria-label="القائمة الرئيسية">
+      <a href="#home" class="text-charcoal border-b-2 border-gold pb-1">الرئيسية</a>
+      <a href="#stages" class="hover:text-charcoal transition pb-1">المستويات</a>
+      <a href="#gallery" class="hover:text-charcoal transition pb-1">معرض الأعمال</a>
+      <a href="#portraits" class="hover:text-charcoal transition pb-1">طلب لوحات بورتريه</a>
+      <a href="#why" class="hover:text-charcoal transition pb-1">لماذا davi artify؟</a>
+      <a href="#news" class="hover:text-charcoal transition pb-1">الورش</a>
+      <a href="#contact" class="hover:text-charcoal transition pb-1">التسجيل</a>
+    </nav>
+    <button id="burger" class="lg:hidden p-2.5 rounded-xl border border-gray-200 hover:bg-gray-50" aria-label="القائمة" aria-expanded="false">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobile-menu" class="lg:hidden flex-col px-6 pb-5 pt-2 gap-3 font-bold text-sm bg-white border-t border-gray-100" aria-label="قائمة الجوال">
+    <a href="#home" class="py-2 text-gold">الرئيسية</a><a href="#stages" class="py-2">المستويات</a><a href="#gallery" class="py-2">معرض الأعمال</a><a href="#portraits" class="py-2">طلب لوحات بورتريه</a>
+    <a href="#why" class="py-2">لماذا davi artify؟</a><a href="#news" class="py-2">الورش</a><a href="#contact" class="py-2">التسجيل</a>
+  </nav>
+</header>
+
+<main>
+<!-- البانر -->
+<section id="home" class="relative overflow-hidden bg-gradient-to-b from-softbg to-white pt-12 pb-20 lg:py-24">
+  <div class="absolute top-10 left-10 w-64 h-64 rounded-full bg-gold/10 blur-3xl pointer-events-none"></div>
+  <div class="absolute bottom-10 right-10 w-72 h-72 rounded-full bg-charcoal/5 blur-3xl pointer-events-none"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center relative z-10">
+    <div class="lg:col-span-7 text-right">
+      <div class="inline-flex items-center gap-2 bg-goldlight border border-gold/30 text-golddark rounded-full px-4 py-1.5 text-xs sm:text-sm font-bold mb-6">
+        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span> التسجيل مفتوح للمجموعة الجديدة — أونلاين وحضوري
+      </div>
+      <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-black leading-[1.22]">احتراف الرسم بالرصاص <span class="block text-gold mt-1">من الصفر</span></h1>
+      <p class="mt-6 text-base sm:text-lg text-slateink leading-8 max-w-2xl font-medium">
+        لو كنت فنان جديد أو عندك خلفية عن الرسم، في <strong class="text-charcoal font-extrabold">davi artify</strong> بعلمك أساسيات الرسم بالرصاص من الصفر لغاية الاحتراف، بأسلوب عملي ومتابعة شخصية خطوة بخطوة.
+      </p>
+      <div class="mt-8 flex flex-wrap items-center gap-4">
+        <a href="#contact" class="gold-gradient text-charcoal font-extrabold rounded-xl px-7 py-3.5 shadow-md hover:shadow-lg transition">التسجيل والقبول ←</a>
+        <a href="#stages" class="bg-white border border-gray-200 hover:border-charcoal font-bold rounded-xl px-7 py-3.5 transition">استكشف المستويات</a>
+      </div>
+      <div class="mt-10 pt-8 border-t border-gray-200/80 grid sm:grid-cols-3 gap-4" id="audience"></div>
+    </div>
+    <div class="lg:col-span-5 relative">
+      <div class="relative mx-auto max-w-md">
+        <div class="hidden sm:block absolute -top-5 -left-5 w-32 h-32 rounded-3xl bg-charcoal"></div>
+        <div class="hidden sm:block absolute -bottom-5 -right-5 w-32 h-32 rounded-3xl bg-gold/25"></div>
+        <div class="relative z-10 rounded-[28px] overflow-hidden shadow-2xl border-4 border-white bg-obsidian aspect-[4/5] flex items-center justify-center">
+              <img src="hero-art.jpg" alt="davi artify - Pencil Art Teacher" class="w-full h-full object-cover" onerror="this.style.display='none'; document.getElementById('hero-placeholder').style.display='flex';" />
+              <div id="hero-placeholder" style="display:none" class="flex-col items-center justify-center text-center p-8 text-white/80">
+                <span class="text-5xl mb-3">✏️</span>
+                <p class="font-bold text-lg text-white">مساحة الصورة الرئيسية</p>
+                <p class="text-xs text-white/60 mt-1">ارفع الصورة الرئيسية باسم hero-art.jpg</p>
+              </div>
+            </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- المستويات التدريبية -->
+<section id="stages" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="text-gold font-extrabold text-sm">المسار التعليمي المتدرج</span>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-black text-charcoal">المستويات التدريبية</h2>
+      <p class="mt-3 text-slateink text-base">رحلة تعليمية منظمة تنقلك من أول مسكة قلم إلى احتراف البورتريه الكامل.</p>
+    </div>
+    <div class="mt-14 grid lg:grid-cols-3 gap-8 items-start">
+
+          <!-- المستوى الأول -->
+          <article class="bg-white rounded-3xl shadow-card hover:shadow-cardhover transition duration-300 border border-gray-100 overflow-hidden flex flex-col">
+            <div class="relative h-60 bg-charcoal overflow-hidden">
+              <img src="level1.jpg" alt="المستوى الأول - أساسيات الرسم بالرصاص" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/15 to-transparent"></div>
+              <span class="absolute top-4 right-4 bg-gold text-charcoal text-xs font-extrabold px-3.5 py-1 rounded-full shadow">المستوى الأول</span>
+              <span class="absolute bottom-3 left-4 bg-white/95 text-charcoal text-[11px] font-black px-3 py-1 rounded-lg shadow">LEVEL 01</span>
+            </div>
+            <div class="p-7 flex-1 flex flex-col">
+              <h3 class="text-xl font-black text-charcoal">أساسيات الرسم بالرصاص</h3>
+              <p class="text-xs font-bold text-golddark mt-1">من الصفر إلى رسم طبيعة صامتة بالرصاص</p>
+              <p class="mt-3 text-sm text-slateink leading-7">المستوى الأول مخصص للمبتدئين والناس العايزة تبني أساس قوي في الرسم بالرصاص قبل الانتقال لرسم الوجه والبورتريه.</p>
+              <div id="lvl1-details" class="details-content mt-5 pt-5 border-t border-gray-100 text-sm space-y-4">
+                <div>
+                  <h4 class="font-extrabold text-charcoal mb-2">حتتعلم في المستوى:</h4>
+                  <ul class="space-y-1.5 text-slateink">
+                    <li>✏️ أنواع ودرجات أقلام الرصاص واستخدام كل درجة</li>
+                    <li>✏️ مسكات القلم وطريقة التحكم فيه</li>
+                    <li>✏️ التحكم في ضغط اليد</li>
+                    <li>✏️ رسم الخطوط والتمارين الأساسية</li>
+                    <li>✏️ رسم الأشكال الهندسية</li>
+                    <li>✏️ فهم النور والظل</li>
+                    <li>✏️ عمل التدرجات بالقلم</li>
+                    <li>✏️ التظليل والدمج بطريقة صحيحة</li>
+                    <li>✏️ فهم الحجم والشكل من خلال الضوء والظل</li>
+                    <li>✏️ تطبيق على رسم طبيعة صامتة</li>
+                  </ul>
+                </div>
+                <div class="bg-softbg p-4 rounded-2xl">
+                  <h4 class="font-extrabold text-charcoal mb-2">بنهاية المستوى حتكون قادر على:</h4>
+                  <ul class="space-y-1 text-slateink text-xs leading-6">
+                    <li>• استخدام أقلام الرصاص بدرجاتها المختلفة</li>
+                    <li>• رسم الأشكال الأساسية بصورة صحيحة</li>
+                    <li>• فهم مصدر الضوء وتوزيع الظلال</li>
+                    <li>• عمل تدرجات ناعمة</li>
+                    <li>• التظليل والدمج بصورة أفضل</li>
+                    <li>• تنفيذ رسمة طبيعة صامتة كاملة</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between gap-3">
+                <button onclick="toggleDetails('lvl1-details', this)" aria-expanded="false" class="text-sm font-extrabold text-charcoal hover:text-gold transition flex items-center gap-1 cursor-pointer"><span>عرض تفاصيل المنهج</span><span class="arrow">▾</span></button>
+                <a href="#contact" onclick="selectStage('المستوى الأول: أساسيات الرسم بالرصاص والطبيعة الصامتة')" class="text-xs font-extrabold bg-charcoal text-white hover:bg-gold hover:text-charcoal px-4 py-2 rounded-xl transition">سجّل في المستوى</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- المستوى الثاني -->
+          <article class="bg-white rounded-3xl shadow-card hover:shadow-cardhover transition duration-300 border border-gray-100 overflow-hidden flex flex-col">
+            <div class="relative h-60 bg-charcoal overflow-hidden">
+              <img src="level2.jpg" alt="المستوى الثاني - رسم أجزاء الوجه" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/15 to-transparent"></div>
+              <span class="absolute top-4 right-4 bg-gold text-charcoal text-xs font-extrabold px-3.5 py-1 rounded-full shadow">المستوى الثاني</span>
+              <span class="absolute bottom-3 left-4 bg-white/95 text-charcoal text-[11px] font-black px-3 py-1 rounded-lg shadow">LEVEL 02</span>
+            </div>
+            <div class="p-7 flex-1 flex flex-col">
+              <h3 class="text-xl font-black text-charcoal">رسم أجزاء الوجه</h3>
+              <p class="text-xs font-bold text-golddark mt-1">تعلّم رسم أجزاء الوجه وتظليلها بالرصاص</p>
+              <p class="mt-3 text-sm text-slateink leading-7">المستوى الثاني مخصص للطلاب العندهم أساسيات الرسم والتظليل وعايزين يبدأوا يتعلموا رسم الوجه بطريقة منظمة؛ بنقسم الوجه لأجزاء ونتعلم كل جزء بصورة منفصلة.</p>
+              <div id="lvl2-details" class="details-content mt-5 pt-5 border-t border-gray-100 text-sm space-y-4">
+                <div>
+                  <h4 class="font-extrabold text-charcoal mb-2">حتتعلم في المستوى:</h4>
+                  <ul class="space-y-1.5 text-slateink">
+                    <li>👁️ رسم العين</li>
+                    <li>👃 رسم الأنف</li>
+                    <li>👄 رسم الفم والشفايف</li>
+                    <li>👂 رسم الأذن</li>
+                    <li>🪮 رسم الشعر</li>
+                    <li>✏️ رسم الحواجب والرموش</li>
+                    <li>✏️ فهم شكل وحجم كل جزء</li>
+                    <li>✏️ النور والظل في أجزاء الوجه</li>
+                    <li>✏️ التظليل والدمج لكل جزء</li>
+                    <li>✏️ تطبيقات عملية على أجزاء الوجه</li>
+                  </ul>
+                </div>
+                <div class="bg-softbg p-4 rounded-2xl">
+                  <h4 class="font-extrabold text-charcoal mb-2">بنهاية المستوى حتكون قادر على:</h4>
+                  <ul class="space-y-1 text-slateink text-xs leading-6">
+                    <li>• رسم العين وفهم تركيبها</li>
+                    <li>• رسم الأنف بالاعتماد على الضوء والظل</li>
+                    <li>• رسم الفم والشفايف وإظهار حجمها</li>
+                    <li>• رسم الأذن</li>
+                    <li>• التعامل مع الشعر ككتلة واتجاهات</li>
+                    <li>• تظليل أجزاء الوجه وإظهار أبعادها</li>
+                    <li>• فهم أجزاء الوجه قبل الانتقال للبورتريه الكامل</li>
+                  </ul>
+                </div>
+                <div class="bg-goldlight border border-gold/30 p-3.5 rounded-xl text-xs text-charcoal leading-6"><strong>ملاحظة مهمة:</strong> نسب الوجه وتركيب الرأس ورسم البورتريه الكامل يتم تناولها في المستوى الثالث.</div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between gap-3">
+                <button onclick="toggleDetails('lvl2-details', this)" aria-expanded="false" class="text-sm font-extrabold text-charcoal hover:text-gold transition flex items-center gap-1 cursor-pointer"><span>عرض تفاصيل المنهج</span><span class="arrow">▾</span></button>
+                <a href="#contact" onclick="selectStage('المستوى الثاني: رسم أجزاء الوجه وتظليلها')" class="text-xs font-extrabold bg-charcoal text-white hover:bg-gold hover:text-charcoal px-4 py-2 rounded-xl transition">سجّل في المستوى</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- المستوى الثالث -->
+          <article class="bg-white rounded-3xl shadow-card hover:shadow-cardhover transition duration-300 border border-gray-100 overflow-hidden flex flex-col">
+            <div class="relative h-60 bg-charcoal overflow-hidden">
+              <img src="level3.jpg" alt="المستوى الثالث - رسم بورتريه كامل" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/15 to-transparent"></div>
+              <span class="absolute top-4 right-4 bg-white text-charcoal text-xs font-extrabold px-3.5 py-1 rounded-full shadow">المستوى الثالث</span>
+              <span class="absolute bottom-3 left-4 bg-white/95 text-charcoal text-[11px] font-black px-3 py-1 rounded-lg shadow">LEVEL 03</span>
+            </div>
+            <div class="p-7 flex-1 flex flex-col">
+              <h3 class="text-xl font-black text-charcoal">رسم بورتريه كامل</h3>
+              <p class="text-xs font-bold text-golddark mt-1">الانتقال إلى رسم بورتريه كامل بالرصاص</p>
+              <p class="mt-3 text-sm text-slateink leading-7">المستوى الثالث هو مرحلة الانتقال لرسم البورتريه الكامل، وفيه بنجمع المهارات السابقة مع النسب والتركيب والضوء والظل.</p>
+              <div id="lvl3-details" class="details-content mt-5 pt-5 border-t border-gray-100 text-sm space-y-4">
+                <div>
+                  <h4 class="font-extrabold text-charcoal mb-2">حتتعلم في المستوى:</h4>
+                  <ul class="space-y-1.5 text-slateink">
+                    <li>🖼️ تحليل صورة المرجع قبل الرسم</li>
+                    <li>📐 نسب الوجه</li>
+                    <li>✏️ الرأس وتركيبه</li>
+                    <li>✏️ تحديد أماكن ملامح الوجه</li>
+                    <li>✏️ ربط العين والأنف والفم داخل الوجه</li>
+                    <li>✏️ فهم الضوء والظل على الوجه كامل</li>
+                    <li>✏️ التظليل والدمج في البورتريه</li>
+                    <li>✏️ رسم الشعر والتفاصيل</li>
+                    <li>✏️ الانتقال من الاسكتش الأولي إلى العمل النهائي</li>
+                    <li>✏️ تنفيذ بورتريه كامل من صورة مرجعية</li>
+                  </ul>
+                </div>
+                <div class="bg-softbg p-4 rounded-2xl">
+                  <h4 class="font-extrabold text-charcoal mb-2">بنهاية المستوى حتكون قادر على:</h4>
+                  <ul class="space-y-1 text-slateink text-xs leading-6">
+                    <li>• تحليل مرجع البورتريه</li>
+                    <li>• تحديد نسب الوجه</li>
+                    <li>• بناء الرأس والوجه</li>
+                    <li>• وضع الملامح في أماكنها الصحيحة</li>
+                    <li>• التعامل مع الضوء والظل على الوجه</li>
+                    <li>• تنفيذ بورتريه كامل بالرصاص من مرجع</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between gap-3">
+                <button onclick="toggleDetails('lvl3-details', this)" aria-expanded="false" class="text-sm font-extrabold text-charcoal hover:text-gold transition flex items-center gap-1 cursor-pointer"><span>عرض تفاصيل المنهج</span><span class="arrow">▾</span></button>
+                <a href="#contact" onclick="selectStage('المستوى الثالث: رسم بورتريه كامل بالرصاص')" class="text-xs font-extrabold bg-charcoal text-white hover:bg-gold hover:text-charcoal px-4 py-2 rounded-xl transition">سجّل في المستوى</a>
+              </div>
+            </div>
+          </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- معرض أعمال الطلاب -->
+<section id="gallery" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="text-gold font-extrabold text-sm">إبداعات المتدربين</span>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-black text-charcoal">معرض أعمال الطلاب</h2>
+      <p class="mt-3 text-slateink">نماذج حقيقية من تطبيقات الطلاب في الطبيعة الصامتة وأجزاء الوجه بالرصاص.</p>
+    </div>
+    <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+      <button onclick="filterGallery('all', this)" class="gallery-filter bg-charcoal text-white font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-full border border-gray-200 transition cursor-pointer">الكل (10)</button>
+      <button onclick="filterGallery('still', this)" class="gallery-filter bg-softbg text-charcoal hover:bg-goldlight font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full border border-gray-200 transition cursor-pointer">طبيعة صامتة (5)</button>
+      <button onclick="filterGallery('features', this)" class="gallery-filter bg-softbg text-charcoal hover:bg-goldlight font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full border border-gray-200 transition cursor-pointer">أجزاء الوجه والشعر (5)</button>
+    </div>
+    <div id="galleryGrid" class="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5">
+      <figure data-category="still" onclick="openLightbox('1000468732.jpg', 'دراسة الظل والنور — طبيعة صامتة')" class="gallery-item group cursor-pointer rounded-2xl overflow-hidden bg-softbg border border-gray-100 shadow-card hover:shadow-cardhover transition">
+        <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000468732.jpg" alt="دراسة الظل والنور" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <figcaption class="p-3 text-center"><span class="block font-bold text-xs sm:text-sm text-charcoal">طبيعة صامتة</span><span class="block text-[11px] text-slateink mt-0.5">تدرج وتظليل</span></figcaption>
+      </figure>
+      <figure data-category="still" onclick="openLightbox('1000516677.jpg', 'توزيع الظلال على الأشكال')" class="gallery-item group cursor-pointer rounded-2xl overflow-hidden bg-softbg border border-gray-100 shadow-card hover:shadow-cardhover transition">
+        <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000516677.jpg" alt="توزيع الظلال على الأشكال" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <figcaption class="p-3 text-center"><span class="block font-bold text-xs sm:text-sm text-charcoal">توزيع الظل والنور</span><span class="block text-[11px] text-slateink mt-0.5">طبيعة صامتة</span></figcaption>
+      </figure>
+      <figure data-category="still" onclick="openLightbox('1000476751.jpg', 'لوحة طبيعة صامتة متكاملة')" class="gallery-item group cursor-pointer rounded-2xl overflow-hidden bg-softbg border border-gray-100 shadow-card hover:shadow-cardhover transition">
+        <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000476751.jpg" alt="لوحة طبيعة صامتة متكاملة" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <figcaption class="p-3 text-center"><span class="block font-bold text-xs sm:text-sm text-charcoal">تكوين طبيعة صامتة</span><span class="block text-[11px] text-slateink mt-0.5">عمل متكامل</span></figcaption>
+      </figure>
+      <figure data-category="still" onclick="openLightbox('1000516660.png', 'الشفافية والانعكاس بالرصاص')" class="gallery-item group cursor-pointer rounded-2xl overflow-hidden bg-softbg border border-gray-100 shadow-card hover:shadow-cardhover transition">
+        <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000516660.png" alt="الشفافية والانعكاس بالرصاص" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <figcaption class="p-3 text-center"><span class="block font-bold text-xs sm:text-sm text-charcoal">الإضاءة والانعكاس</span><span class="block text-[11px] text-slateink mt-0.5">تطبيق رصاص</span></figcaption>
+      </figure>
+      <figure data-category="still" onclick="openLightbox('1000516657.png', 'تفاصيل الظل واللمعة')" class="gallery-item group cursor-pointer rounded-2xl overflow-hidden bg-softbg border border-gray-100 shadow-card hover:shadow-cardhover transition">
+        <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000516657.png" alt="تفاصيل الظل واللمعة" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <figcaption class="p-3 text-center"><span class="block font-bold text-xs sm:text-sm text-charcoal">اللمعة والظل المرمي</span><span class="block text-[11px] text-slateink mt-0.5">تطبيق عملي</span></figcaption>
+      </figure>
+      <figure data-category="features" onclick="openLightbox('1000516674.jpg', 'بناء وخطوط العين بالرصاص')" class="gallery-item group cursor-pointer rounded-2xl overflow-hidden bg-softbg border border-gray-100 shadow-card hover:shadow-cardhover transition">
+        <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000516674.jpg" alt="بناء وخطوط العين بالرصاص" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <figcaption class="p-3 text-center"><span class="block font-bold text-xs sm:text-sm text-charcoal">دراسة العين</span><span class="block text-[11px] text-slateink mt-0.5">أجزاء الوجه</span></figcaption>
+      </figure>
+      <figure data-category="features" onclick="openLightbox('1000516671.jpg', 'تظليل العين والرموش والشعر')" class="gallery-item group cursor-pointer rounded-2xl overflow-hidden bg-softbg border border-gray-100 shadow-card hover:shadow-cardhover transition">
+        <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000516671.jpg" alt="تظليل العين والرموش والشعر" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <figcaption class="p-3 text-center"><span class="block font-bold text-xs sm:text-sm text-charcoal">العين والرموش</span><span class="block text-[11px] text-slateink mt-0.5">أجزاء الوجه</span></figcaption>
+      </figure>
+      <figure data-category="features" onclick="openLightbox('1000516670.jpg', 'دراسة الأنف وملامح الوجه')" class="gallery-item group cursor-pointer rounded-2xl overflow-hidden bg-softbg border border-gray-100 shadow-card hover:shadow-cardhover transition">
+        <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000516670.jpg" alt="دراسة الأنف وملامح الوجه" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <figcaption class="p-3 text-center"><span class="block font-bold text-xs sm:text-sm text-charcoal">دراسة الأنف</span><span class="block text-[11px] text-slateink mt-0.5">أجزاء الوجه</span></figcaption>
+      </figure>
+      <figure data-category="features" onclick="openLightbox('1000516667.jpg', 'انسيابية واتجاهات الشعر')" class="gallery-item group cursor-pointer rounded-2xl overflow-hidden bg-softbg border border-gray-100 shadow-card hover:shadow-cardhover transition">
+        <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000516667.jpg" alt="انسيابية واتجاهات الشعر" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <figcaption class="p-3 text-center"><span class="block font-bold text-xs sm:text-sm text-charcoal">رسم الشعر</span><span class="block text-[11px] text-slateink mt-0.5">كتلة واتجاهات</span></figcaption>
+      </figure>
+      <figure data-category="features" onclick="openLightbox('1000516663.jpg', 'دراسة الشفايف والتظليل')" class="gallery-item group cursor-pointer rounded-2xl overflow-hidden bg-softbg border border-gray-100 shadow-card hover:shadow-cardhover transition">
+        <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000516663.jpg" alt="دراسة الشفايف والتظليل" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <figcaption class="p-3 text-center"><span class="block font-bold text-xs sm:text-sm text-charcoal">دراسة الشفايف</span><span class="block text-[11px] text-slateink mt-0.5">أجزاء الوجه</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- نافذة عرض الصورة المكبرة -->
+<div id="lightboxModal" onclick="closeLightbox(event)" style="display:none;" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true">
+  <div class="relative max-w-2xl w-full bg-charcoal border border-white/15 rounded-3xl overflow-hidden shadow-2xl">
+    <button onclick="closeLightbox()" aria-label="إغلاق" class="absolute top-4 left-4 z-10 w-10 h-10 rounded-full bg-white text-charcoal font-black flex items-center justify-center hover:bg-gold transition cursor-pointer">✕</button>
+    <img id="lightboxImg" src="" alt="" class="w-full max-h-[75vh] object-contain bg-black" />
+    <div class="p-4 text-center text-white font-bold text-sm" id="lightboxCaption"></div>
+  </div>
+</div>
+
+<!-- قسم طلب لوحات بورتريه -->
+<section id="portraits" class="py-20 bg-softbg border-y border-gray-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="text-gold font-extrabold text-sm">أعمال فنية حسب الطلب</span>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-black text-charcoal">طلب لوحات بورتريه</h2>
+      <p class="mt-3 text-slateink">لوحات بورتريه مرسومة بالرصاص بعناية، وتأتي جاهزة <strong class="text-charcoal">ببرواز وتغليف</strong> لتكون هدية مميزة أو قطعة فنية في منزلك.</p>
+    </div>
+    <div class="mt-10 grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+      <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-card border border-gray-100 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2"><span class="bg-goldlight text-golddark text-xs font-extrabold px-3.5 py-1 rounded-full">مقاس A4</span><span class="text-xs font-bold text-slateink">شامل برواز وتغليف</span></div>
+          <div class="mt-4 text-3xl font-black text-charcoal">90 ألف</div>
+          <p class="mt-2 text-sm text-slateink leading-7">مناسب للبورتريه الفردي وللإهداءات الأنيقة بتفاصيل دقيقة وتغليف مرتب.</p>
+        </div>
+        <a href="#contact" onclick="selectPortraitSize('A4 — 90 ألف (شامل برواز وتغليف)')" class="mt-6 inline-flex items-center justify-center gap-2 bg-charcoal text-white hover:bg-gold hover:text-charcoal font-extrabold text-sm rounded-xl py-3 px-5 transition"><span>اطلب مقاس A4</span><span>←</span></a>
+      </div>
+      <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-card border border-gold/40 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2"><span class="gold-gradient text-charcoal text-xs font-extrabold px-3.5 py-1 rounded-full">مقاس A3</span><span class="text-xs font-bold text-slateink">شامل برواز وتغليف</span></div>
+          <div class="mt-4 text-3xl font-black text-charcoal">120 ألف</div>
+          <p class="mt-2 text-sm text-slateink leading-7">حجم أكبر وأوضح لإبراز التفاصيل والملامح، مثالي للعرض والتعليق أو الهدايا المميزة.</p>
+        </div>
+        <a href="#contact" onclick="selectPortraitSize('A3 — 120 ألف (شامل برواز وتغليف)')" class="mt-6 inline-flex items-center justify-center gap-2 gold-gradient text-charcoal shadow-sm hover:opacity-95 font-extrabold text-sm rounded-xl py-3 px-5 transition"><span>اطلب مقاس A3</span><span>←</span></a>
+      </div>
+    </div>
+    <div class="mt-14">
+      <h3 class="text-xl sm:text-2xl font-black text-charcoal text-center">أمثلة من لوحات البورتريه</h3>
+      <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
+        <figure onclick="openLightbox('1000554375.jpg', 'بورتريه بالرصاص — ببرواز وتغليف')" class="group cursor-pointer rounded-2xl overflow-hidden bg-white border border-gray-100 shadow-card hover:shadow-cardhover transition">
+          <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000554375.jpg" alt="بورتريه بالرصاص" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+          <figcaption class="p-3 text-center text-xs font-bold text-charcoal">بورتريه بالرصاص — برواز وتغليف</figcaption>
+        </figure>
+        <figure onclick="openLightbox('1000554372.jpg', 'بورتريه بابتسامة وتفاصيل — ببرواز وتغليف')" class="group cursor-pointer rounded-2xl overflow-hidden bg-white border border-gray-100 shadow-card hover:shadow-cardhover transition">
+          <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000554372.jpg" alt="بورتريه بالرصاص" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+          <figcaption class="p-3 text-center text-xs font-bold text-charcoal">بورتريه وتفاصيل — برواز وتغليف</figcaption>
+        </figure>
+        <figure onclick="openLightbox('1000554376.jpg', 'بورتريه شخصي — ببرواز وتغليف')" class="group cursor-pointer rounded-2xl overflow-hidden bg-white border border-gray-100 shadow-card hover:shadow-cardhover transition">
+          <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000554376.jpg" alt="بورتريه شخصي" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+          <figcaption class="p-3 text-center text-xs font-bold text-charcoal">بورتريه شخصي — برواز وتغليف</figcaption>
+        </figure>
+        <figure onclick="openLightbox('1000554373.jpg', 'بورتريه تخرج وهدايا — ببرواز وتغليف')" class="group cursor-pointer rounded-2xl overflow-hidden bg-white border border-gray-100 shadow-card hover:shadow-cardhover transition">
+          <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000554373.jpg" alt="بورتريه تخرج" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+          <figcaption class="p-3 text-center text-xs font-bold text-charcoal">بورتريه إهداء وتخرج — برواز وتغليف</figcaption>
+        </figure>
+        <figure onclick="openLightbox('1000008153.jpg', 'لوحة بورتريه مؤطرة')" class="group cursor-pointer rounded-2xl overflow-hidden bg-white border border-gray-100 shadow-card hover:shadow-cardhover transition">
+          <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000008153.jpg" alt="لوحة بورتريه مؤطرة" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+          <figcaption class="p-3 text-center text-xs font-bold text-charcoal">بورتريه مؤطر بالرصاص</figcaption>
+        </figure>
+        <figure onclick="openLightbox('1000008163.jpg', 'بورتريه ملامح وتظليل')" class="group cursor-pointer rounded-2xl overflow-hidden bg-white border border-gray-100 shadow-card hover:shadow-cardhover transition">
+          <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000008163.jpg" alt="بورتريه ملامح وتظليل" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+          <figcaption class="p-3 text-center text-xs font-bold text-charcoal">دراسة ملامح وتظليل</figcaption>
+        </figure>
+        <figure onclick="openLightbox('1000008151.jpg', 'بورتريه تعبيري مؤطر')" class="group cursor-pointer rounded-2xl overflow-hidden bg-white border border-gray-100 shadow-card hover:shadow-cardhover transition">
+          <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000008151.jpg" alt="بورتريه تعبيري مؤطر" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+          <figcaption class="p-3 text-center text-xs font-bold text-charcoal">بورتريه تعبيري — برواز وتغليف</figcaption>
+        </figure>
+        <figure onclick="openLightbox('1000008152.jpg', 'بورتريه واقعي بالرصاص')" class="group cursor-pointer rounded-2xl overflow-hidden bg-white border border-gray-100 shadow-card hover:shadow-cardhover transition">
+          <div class="aspect-[3/4] overflow-hidden bg-zinc-100"><img src="1000008152.jpg" alt="بورتريه واقعي بالرصاص" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+          <figcaption class="p-3 text-center text-xs font-bold text-charcoal">بورتريه واقعي — برواز وتغليف</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- لماذا -->
+<section id="why" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-black">لماذا davi artify؟</h2>
+      <p class="mt-3 text-slateink">مزايا تخلّي تعلّم الرسم أسهل وأمتع.</p>
+    </div>
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="why-grid"></div>
+  </div>
+</section>
+
+<!-- الإحصائيات -->
+<section class="bg-charcoal text-white py-16">
+  <div class="max-w-5xl mx-auto px-4 grid sm:grid-cols-3 gap-10 text-center">
+    <div><div class="text-5xl font-black text-gold"><span class="count" data-to="500">0</span>+</div><div class="mt-2 font-bold">طالب وطالبة</div></div>
+    <div><div class="text-5xl font-black text-gold"><span class="count" data-to="1">0</span></div><div class="mt-2 font-bold">مدرب متخصص بمتابعة شخصية</div></div>
+    <div><div class="text-5xl font-black text-gold"><span class="count" data-to="90">0</span>%</div><div class="mt-2 font-bold">نسبة النجاح</div></div>
+  </div>
+</section>
+
+<!-- الورش والأنشطة -->
+<section id="news" class="py-20 bg-softbg border-t border-gray-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="text-gold font-extrabold text-sm">مجتمع الرسم</span>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-black text-charcoal">أخبار وأنشطة الورش</h2>
+      <p class="mt-3 text-slateink">لقطات من الورش العملية، التدريب بالرصاص، والتلوين مع المشاركين.</p>
+    </div>
+    <div class="mt-12 grid md:grid-cols-3 gap-8">
+      <article onclick="openLightbox('1000536687.jpg', 'ورشة أساسيات الرسم والتظليل بالرصاص')" class="group cursor-pointer bg-white rounded-3xl overflow-hidden shadow-card hover:shadow-cardhover transition">
+        <div class="h-56 bg-zinc-200 overflow-hidden"><img src="1000536687.jpg" alt="ورشة أساسيات الرسم والتظليل بالرصاص" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <div class="p-6"><span class="inline-block bg-goldlight text-golddark text-xs font-extrabold px-3 py-1 rounded-full">ورش الرصاص</span>
+          <h3 class="mt-3 text-lg font-black text-charcoal leading-7">تطبيقات عملية للخطوط والتظليل بالرصاص</h3><p class="mt-2 text-xs text-slateink leading-6">متابعة مباشرة للمتدربين أثناء بناء الأشكال وتوزيع الظلال على الورق.</p></div>
+      </article>
+      <article onclick="openLightbox('1000513353.jpg', 'ورشة التلوين والأعمال الفنية')" class="group cursor-pointer bg-white rounded-3xl overflow-hidden shadow-card hover:shadow-cardhover transition">
+        <div class="h-56 bg-zinc-200 overflow-hidden"><img src="1000513353.jpg" alt="ورشة التلوين والأعمال الفنية" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <div class="p-6"><span class="inline-block bg-emerald-50 text-emerald-700 text-xs font-extrabold px-3 py-1 rounded-full">ورش التلوين</span>
+          <h3 class="mt-3 text-lg font-black text-charcoal leading-7">جلسات تلوين وإبداع على اللوحات الصغيرة</h3><p class="mt-2 text-xs text-slateink leading-6">أجواء تفاعلية تجمع بين البساطة، الإحساس باللون، والتطبيق العملي.</p></div>
+      </article>
+      <article onclick="openLightbox('1000488057.jpg', 'ختام ورشة وإنجاز أعمال المشاركين')" class="group cursor-pointer bg-white rounded-3xl overflow-hidden shadow-card hover:shadow-cardhover transition">
+        <div class="h-56 bg-zinc-200 overflow-hidden"><img src="1000488057.jpg" alt="ختام ورشة وإنجاز أعمال المشاركين" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" /></div>
+        <div class="p-6"><span class="inline-block bg-zinc-100 text-charcoal text-xs font-extrabold px-3 py-1 rounded-full">إنجازات الورش</span>
+          <h3 class="mt-3 text-lg font-black text-charcoal leading-7">مشاركة المتدربين لأعمالهم بعد التطبيق</h3><p class="mt-2 text-xs text-slateink leading-6">لحظات ختامية توثق تجربة المشاركين وخروجهم بأعمال فنية من تنفيذهم.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- قسم التسجيل وطلب اللوحات -->
+<section id="contact" class="py-20 bg-white">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6">
+    <div class="text-center">
+      <span class="text-gold font-extrabold text-sm">كورسات أو أعمال فنية خاصة</span>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-black text-charcoal">التسجيل وطلب لوحات بورتريه</h2>
+      <p class="mt-3 text-slateink">سجّل في المستويات التدريبية أو قدّم طلب لوحة بورتريه مخصصة وسنكمل التفاصيل عبر واتساب.</p>
+    </div>
+    <form id="regForm" class="mt-10 bg-softbg border border-gray-200/80 rounded-3xl p-6 sm:p-10 shadow-card grid gap-5">
+      <div><label class="block font-bold text-sm text-charcoal mb-2">الاسم الكامل</label>
+        <input required name="name" class="w-full border border-gray-300 focus:border-gold focus:ring-2 focus:ring-gold/20 rounded-xl px-4 py-3.5 bg-white outline-none transition" placeholder="اكتب اسمك الثلاثي"></div>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div><label class="block font-bold text-sm text-charcoal mb-2">رقم الهاتف / واتساب</label>
+          <input required name="phone" type="tel" dir="ltr" class="w-full border border-gray-300 focus:border-gold focus:ring-2 focus:ring-gold/20 rounded-xl px-4 py-3.5 bg-white outline-none transition text-right" placeholder="09xxxxxxxx"></div>
+        <div><label class="block font-bold text-sm text-charcoal mb-2">نوع الخدمة / الطلب</label>
+          <select id="serviceType" name="service_type" onchange="handleServiceChange()" class="w-full border border-gray-300 focus:border-gold focus:ring-2 focus:ring-gold/20 rounded-xl px-4 py-3.5 bg-white outline-none transition">
+            <option value="course">تسجيل في كورس رسم بالرصاص</option>
+            <option value="portrait_order">طلب لوحات بورتريه</option>
+          </select></div>
+      </div>
+      <!-- حقول الكورس -->
+      <div id="courseFields" class="grid sm:grid-cols-2 gap-5">
+        <div><label class="block font-bold text-sm text-charcoal mb-2">مستواك الحالي في الرسم</label>
+          <select name="current_level" class="w-full border border-gray-300 focus:border-gold focus:ring-2 focus:ring-gold/20 rounded-xl px-4 py-3.5 bg-white outline-none transition">
+            <option>مبتدئ تماماً (من الصفر)</option><option>عندي خلفية بسيطة عن الرسم</option><option>أرسم بورتريه وعايز أطور مستواي</option>
+          </select></div>
+        <div><label class="block font-bold text-sm text-charcoal mb-2">المستوى المطلوب</label>
+          <select id="stageSelect" name="stage" class="w-full border border-gray-300 focus:border-gold focus:ring-2 focus:ring-gold/20 rounded-xl px-4 py-3.5 bg-white outline-none transition">
+            <option>المستوى الأول: أساسيات الرسم بالرصاص والطبيعة الصامتة</option>
+            <option>المستوى الثاني: رسم أجزاء الوجه وتظليلها</option>
+            <option>المستوى الثالث: رسم بورتريه كامل بالرصاص</option>
+          </select></div>
+      </div>
+      <!-- حقول طلب لوحات بورتريه -->
+      <div id="portraitFields" style="display:none" class="space-y-4 bg-goldlight/60 border border-gold/30 rounded-2xl p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="font-extrabold text-sm text-charcoal">تفاصيل طلب لوحات بورتريه 🎨</span>
+          <span class="text-xs font-extrabold bg-white text-charcoal border border-gold/40 px-3 py-1 rounded-full">يشمل برواز وتغليف</span>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div><label class="block font-bold text-xs text-charcoal mb-1.5">المقاس والسعر</label>
+            <select name="portrait_size" class="w-full border border-gray-300 focus:border-gold rounded-xl px-3.5 py-3 bg-white text-sm outline-none">
+              <option value="A4 — 90 ألف (شامل برواز وتغليف)">مقاس A4 — 90 ألف (شامل برواز وتغليف)</option>
+              <option value="A3 — 120 ألف (شامل برواز وتغليف)">مقاس A3 — 120 ألف (شامل برواز وتغليف)</option>
+            </select></div>
+          <div><label class="block font-bold text-xs text-charcoal mb-1.5">ملاحظات أو تفاصيل إضافية</label>
+            <input name="portrait_details" class="w-full border border-gray-300 focus:border-gold rounded-xl px-3.5 py-3 bg-white text-sm outline-none" placeholder="مثال: بورتريه فردي، هدية، أو ملاحظة"></div>
+        </div>
+        <p class="text-xs text-slateink font-semibold">• البورتريه يأتي جاهزاً ببرواز وتغليف.<br>• بعد إرسال الطلب عبر واتساب يمكنك إرسال الصورة المرجعية للوحة مباشرة.</p>
+      </div>
+      <button type="submit" id="submitBtn" class="gold-gradient text-charcoal font-black text-base rounded-xl py-4 shadow-md hover:shadow-lg transition mt-2 cursor-pointer">أرسل طلب التسجيل عبر واتساب ←</button>
+      <a href="https://wa.me/249992039486" target="_blank" rel="noopener" class="text-center text-sm font-bold text-slateink hover:text-charcoal underline">أو تواصل معي مباشرة على واتساب: 0992039486</a>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- الفوتر -->
+<footer id="footer" class="bg-charcoal text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14 grid md:grid-cols-3 gap-10">
+    <div>
+      <div class="flex items-center gap-3">
+        <span class="w-14 h-14 rounded-2xl bg-white flex items-center justify-center overflow-hidden"><img src="logo.png" alt="davi artify" class="w-full h-full object-contain" onerror="this.style.display='none'"></span>
+        <span class="text-xl font-black">davi artify</span>
+      </div>
+      <p class="mt-4 text-white/70 text-sm leading-7">نعلّم الرسم بالرصاص من الصفر حتى احتراف البورتريه، أونلاين وحضوري.</p>
+    </div>
+    <div>
+      <h3 class="font-extrabold text-lg mb-4 text-gold">روابط سريعة</h3>
+      <ul class="grid gap-2 text-white/70 text-sm">
+        <li><a class="hover:text-white" href="#stages">المستويات التدريبية</a></li><li><a class="hover:text-white" href="#gallery">معرض الأعمال</a></li>
+        <li><a class="hover:text-white" href="#why">لماذا davi artify؟</a></li><li><a class="hover:text-white" href="#contact">التسجيل</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-extrabold text-lg mb-4 text-gold">اتصل بنا</h3>
+      <ul class="grid gap-2 text-white/70 text-sm">
+        <li><a class="hover:text-white" dir="ltr" href="tel:+249992039486">0992039486</a></li>
+        <li><a class="hover:text-white" href="https://wa.me/249992039486" target="_blank" rel="noopener">واتساب</a></li>
+        <li>السودان — أونلاين وحضوري</li>
+      </ul>
+      <!-- استبدل الرابط برابط موقعك على خرائط جوجل -->
+      <a href="https://www.google.com/maps" target="_blank" rel="noopener" class="mt-5 block rounded-2xl border border-white/30 h-24 bg-white hatch relative">
+        <span class="absolute inset-0 flex items-center justify-center text-2xl">📍</span>
+        <span class="absolute bottom-2 right-2 bg-charcoal text-white text-xs font-bold rounded-md px-2 py-1">عرض على خرائط جوجل</span>
+      </a>
+    </div>
+  </div>
+  <div class="border-t border-white/10 py-5 text-center text-xs text-white/50">جميع الحقوق محفوظة © davi artify ٢٠٢٦</div>
+</footer>
+
+<script>
+const WHATSAPP="249992039486"; // رقم الواتساب بالصيغة الدولية
+
+document.getElementById('audience').innerHTML=["مناسب للمبتدئين","مناسب لمن يملك خلفية عن الرسم","مناسب لمن يرسم بورتريه وعايز يحترف"].map(x=>`<div class="flex items-center gap-2.5"><span class="w-7 h-7 rounded-lg bg-goldlight text-gold flex items-center justify-center shrink-0 font-bold">✓</span><span class="text-sm font-bold">${x}</span></div>`).join('');
+
+const why=[["👤","متابعة شخصية","كل طالب بيتابعه المدرب بنفسه وبيصحح أعماله."],["🌐","أونلاين وحضوري","اختار الأنسب ليك من أي مكان في السودان."],["📈","منهج متدرج","ثلاثة مستويات من أول خط لحد البورتريه."],["✏️","تمارين عملية","كل درس ينتهي برسمة تنفذها بيدك."],["🖼️","معرض لأعمالك","بنعرض أفضل أعمال الطلاب في كل دفعة."],["🎯","خطوة بخطوة","شرح مبسّط يناسب المبتدئين ومن لديه خلفية."]];
+document.getElementById('why-grid').innerHTML=why.map(w=>`<div class="bg-white rounded-3xl border border-gray-100 shadow-card hover:shadow-cardhover transition p-6"><div class="w-12 h-12 rounded-2xl bg-goldlight text-2xl flex items-center justify-center">${w[0]}</div><h3 class="mt-4 font-black text-lg">${w[1]}</h3><p class="mt-1 text-sm text-slateink leading-7">${w[2]}</p></div>`).join('');
+
+function toggleDetails(id,btn){const o=document.getElementById(id).classList.toggle('open');btn.setAttribute('aria-expanded',o);const sp=btn.querySelectorAll('span');sp[0].textContent=o?'إخفاء التفاصيل':'عرض تفاصيل المنهج';sp[1].textContent=o?'▴':'▾';}
+function selectStage(txt){document.getElementById('serviceType').value='course';handleServiceChange();const sel=document.getElementById('stageSelect');[...sel.options].forEach((o,i)=>{if(o.text===txt)sel.selectedIndex=i;});}
+function selectPortraitSize(v){document.getElementById('serviceType').value='portrait_order';handleServiceChange();document.querySelector('[name=portrait_size]').value=v;}
+function filterGallery(cat,btn){document.querySelectorAll('.gallery-item').forEach(f=>f.style.display=(cat==='all'||f.dataset.category===cat)?'':'none');
+document.querySelectorAll('.gallery-filter').forEach(b=>{b.classList.remove('bg-charcoal','text-white','font-extrabold');b.classList.add('bg-softbg','text-charcoal','font-bold');});
+btn.classList.remove('bg-softbg','text-charcoal','font-bold');btn.classList.add('bg-charcoal','text-white','font-extrabold');}
+function openLightbox(src,cap){const m=document.getElementById('lightboxModal'),i=document.getElementById('lightboxImg');i.src=src;i.alt=cap;document.getElementById('lightboxCaption').textContent=cap;m.style.display='flex';document.body.style.overflow='hidden';}
+function closeLightbox(e){if(e&&e.target!==e.currentTarget)return;document.getElementById('lightboxModal').style.display='none';document.body.style.overflow='';}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox();});
+document.querySelectorAll('img').forEach(im=>{const h=()=>{im.style.visibility='hidden'};im.addEventListener('error',h);if(im.complete&&im.naturalWidth===0&&im.getAttribute('src'))h();});
+function handleServiceChange(){const p=document.getElementById('serviceType').value==='portrait_order';
+document.getElementById('courseFields').style.display=p?'none':'';
+document.getElementById('portraitFields').style.display=p?'block':'none';
+document.getElementById('submitBtn').textContent=p?'أرسل طلب البورتريه عبر واتساب ←':'أرسل طلب التسجيل عبر واتساب ←';}
+
+const burger=document.getElementById('burger'),menu=document.getElementById('mobile-menu');
+burger.onclick=()=>burger.setAttribute('aria-expanded',menu.classList.toggle('open'));
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target,to=+el.dataset.to,st=Math.max(1,Math.ceil(to/50));let n=0;const t=setInterval(()=>{n=Math.min(to,n+st);el.textContent=n;if(n>=to)clearInterval(t)},25);io.unobserve(el)}}),{threshold:.6});
+document.querySelectorAll('.count').forEach(el=>io.observe(el));
+
+document.getElementById('regForm').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);let m;
+if(d.get('service_type')==='portrait_order'){
+m=`مرحباً، أرغب بطلب لوحة بورتريه من davi artify.\nالاسم: ${d.get('name')}\nالهاتف: ${d.get('phone')}\nالمقاس والسعر: ${d.get('portrait_size')}\nملاحظات: ${d.get('portrait_details')||'لا يوجد'}`;
+}else{
+m=`مرحباً، أرغب بالتسجيل في كورس رسم بالرصاص مع davi artify.\nالاسم: ${d.get('name')}\nالهاتف: ${d.get('phone')}\nمستواي الحالي: ${d.get('current_level')}\nالمستوى المطلوب: ${d.get('stage')}`;}
+window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}`,'_blank');});
+</script>
+</body>
+</html>
